@@ -8,7 +8,7 @@ For information, you can visit my [homepage](https://philfan.cn) or [contact me]
 
 ## Research & Learning
 
-- 📃 [Agentero](https://github.com/poco-ai/Agentero)(🌟3K): Agent-friendly paper management. An alternative to Zotero.
+- 📃 [Agentero](https://github.com/poco-ai/Agentero)(🌟3K): Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing.
 - 🌐 Personal Blogs: Flowing the motto of "learn in public", I maintain 3 note websites to collect different parts of my life, check
   - [learning experience](https://note.philfan.cn)
   - [development notes](https://dev.philfan.cn)
