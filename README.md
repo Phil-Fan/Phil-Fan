@@ -2,8 +2,6 @@
 
 I'm PhilFan, undergraduate@ZJU 2022, currently interested in AI Efficiency.
 
-![](https://komarev.com/ghpvc/?username=Phil-Fan&&style=flat-square)
-
 For information, you can visit my [homepage](https://philfan.cn) or [contact me](mailto:hw.phil.fan@gmail.com) !
 
 ## Research & Learning
@@ -33,3 +31,5 @@ For information, you can visit my [homepage](https://philfan.cn) or [contact me]
 
 - [Celechron](https://github.com/Celechron/Celechron): One of the most popular utility apps among ZJU students.
 - [AutoGLM-GUI](https://github.com/suyiiyii/AutoGLM-GUI)(🌟1K): an modern GUI controller for mobile use agent AutoGLM.
+
+![views](https://komarev.com/ghpvc/?username=Phil-Fan&&style=flat-square)
