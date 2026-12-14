@@ -8,7 +8,7 @@ For information, you can visit my [homepage](https://philfan.cn) or [contact me]
 
 ## Research & Learning
 
-- 📃 [Agentero](https://github.com/poco-ai/Agentero)(🌟3K): Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing.
+- 📃 [Agentero](https://github.com/poco-ai/Agentero)(🌟3.3K): Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing.
 - 🌐 Personal Blogs: Flowing the motto of "learn in public", I maintain 3 note websites to collect different parts of my life, check
   - [learning experience](https://note.philfan.cn)
   - [development notes](https://dev.philfan.cn)
@@ -21,7 +21,7 @@ For information, you can visit my [homepage](https://philfan.cn) or [contact me]
 - 🔋 [ZJU-Charger](https://github.com/ZJU-Charger/ZJU-Charger): One click visualization website for electronic motorbikes charger in ZJU. Used by over 5K+ ZJUers.
 - 💰 [Clip 票夹](https://clip.philfan.cn): All-in-one reimbursement assistant for ZJU students.
 - ⚔️ Collections & Configurations
-  - [awesome-zju-tools](https://github.com/Phil-Fan/awesome-zju-tools)(🌟220): awesome list for ZJUers.
+  - [awesome-zju-tools](https://github.com/Phil-Fan/awesome-zju-tools)(🌟250): awesome list for ZJUers.
   - [dot-files](https://github.com/Phil-Fan/dot-files): my settings governed by chezmoi.
   - [Template](https://github.com/Phil-Fan/Template): Some templates I use, markdown,latex,beamer,powerpoint.
 - ⚙️ Scripts
