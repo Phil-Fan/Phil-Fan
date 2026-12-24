@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm PhilFan, undergraduate@ZJU 2022, currently interested in AI Efficiency.
+I'm PhilFan, Ph.D. studente@ZJU, currently interested in AI Efficiency.
 
 For information, you can visit my [homepage](https://philfan.cn) or [contact me](mailto:hw.phil.fan@gmail.com) !
 
